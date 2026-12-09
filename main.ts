@@ -23,7 +23,7 @@ if (chars.length < 1 || chars.length > 200) {
 }
 for (const ch of chars) {
   const n = ch.codePointAt(0) as number;
-  if ((n < 32 && n !== 10) || n === 127) {
+  if (n < 32 || n === 127) {
     fail("control character in rule");
   }
 }
